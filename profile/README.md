@@ -2,13 +2,13 @@
   <img src="https://raw.githubusercontent.com/concedobr/.github/main/profile/capa.png" alt="Concedo. Cookies sob seu controle." width="100%">
 </a>
 
-## Quem visita escolhe. O seu site respeita.
+Oi! Aqui ficam os repositórios abertos do Concedo.
 
 O Concedo é o aviso de cookies feito para sites brasileiros. Ele pergunta antes, segura as ferramentas de medição e de anúncio que reconhece e guarda o registro de cada escolha. O Google recebe a resposta pelo Consent Mode v2.
 
 ### Nossos repositórios
 
-| | |
+| Repositório | O que tem |
 | --- | --- |
 | [**concedo-gtm-template**](https://github.com/concedobr/concedo-gtm-template) | O modelo oficial do Concedo para o Google Tag Manager |
 | [**concedo-wordpress**](https://github.com/concedobr/concedo-wordpress) | O código do nosso [plugin no WordPress.org](https://wordpress.org/plugins/concedo/) |
